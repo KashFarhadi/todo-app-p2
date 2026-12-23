@@ -1,5 +1,21 @@
 # Assessment: Todos Part 1
 
+## Run it
+
+Needs Node 24.15 or newer (22.22.2 or newer also works). The app is built with [Vite](https://vite.dev/).
+
+```sh
+npm ci
+npm start          # development server at http://localhost:3000
+npm test           # tests in watch mode; npm test -- --run runs them once
+npm run build      # production build in build/
+npx vite preview   # serve the build at http://localhost:4173/todo-app-p2/
+```
+
+The production build is made for the `/todo-app-p2/` sub-path from `homepage`, but the router has no matching `basename`, so the todo list does not show under that path. This was already true before the move to Vite. Use `npm start` to use the app.
+
+`npm run deploy` publishes `build/` with `gh-pages`, which is not a listed dependency. Install it first with `npm install --no-save gh-pages`.
+
 Fork then clone this repository: [https://gitlab.com/kenzie-academy/se/fe/react/assessment---todo-app-part-1](https://gitlab.com/kenzie-academy/se/fe/react/assessment---todo-app-part-1)
 
 For this assessment, you'll be extending a todo application such that users can actually interact with it.
